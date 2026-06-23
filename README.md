@@ -57,9 +57,25 @@ To list your or any other dataset(s) here, please create an issue.
 
 <sup>[1](#isicfootnote)</sup> The Gallery section of the ISIC Archive includes the following datasets:
 
+- 15 Exemplar Infundibulocystic Basal Cell Carcinomas (15 images)
 - 2018 JID Editorial Images (100 images)
+- BRAAFF-Annotated Acral Lesions Dataset (BALD) (666 images)
+- Consumer AI apps (35 images)
 - Dermoscopedia (CC-BY) (5 images)
+- EASY Dermoscopy Expert Agreement Study (248 images)
 - HAM10000 (10015 images)
+- iToBoS 2024 - Skin Lesion Detection with 3D-TBP (Clinical Hospital of Barcelona (Spain) (7729) and the University of Queensland (Australia) (225). images)
+- Longitudinal overview images of posterior trunks (36 images)
+- MEL-SELF - Dermoscopic (3008 images)
+- MILK10k (10480 images)
+- MILK10k Benchmark (958 images)
 - MSK-1 (1100 images), MSK-2 (1535 images), MSK-3 (225 images), MSK-4 (947 images), MSK-5 (111 images)
+- MSKCC Consecutive biopsies across year 2020_cohort (1295 images)
+- MSKCC Skin Tone Labeling Dataset (4879 images)
+- Newly-acquired and longer-existing acquired melanoma and nevi (187 images)
+- PROVe-AI (603 images)
+- Reflectance confocal microscopy (48 images)
+- Repeated Dermoscopic Images of Melanocytic Lesions (585 images)
 - SONIC (9251 images)
 - UDA-1 (557 images), UDA-2 (60 images)
+
